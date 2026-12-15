@@ -28,5 +28,7 @@ Código: `02_cancion/arreglos/bocetos.py`. Estética limpia (sin degradación de
 2. **Vagón entre nubes** — 54 BPM. Acordes sin tercera con notas del motivo (Misus2 · Lasus2 · Sisus4 · Misus2). Sin percusión, piano limpio, viento protagonista; una «nube» filtra toda la mezcla y la vuelve a abrir; vidrio con las 2 primeras notas.
 3. **Ventanilla en cinco** — 66 BPM. Mimaj7 ↔ Famaj7. Traqueteo en ciclos de 5 tiempos contra el motivo en 4; eco fantasma del motivo a un tritono, casi inaudible; más burbujas.
 
-Elección del autor: pendiente.
+**Elección del autor (2026-12-15): arreglo 3 · «Ventanilla en cinco».**
+
+## Paso 5 · Estructura completa — propuesta del asistente, pendiente de aprobación/modificación del autor
 - Nota: se evitará imitar sonidos de sistemas operativos, jingles o tonos de marcas concretas (obras identificables).

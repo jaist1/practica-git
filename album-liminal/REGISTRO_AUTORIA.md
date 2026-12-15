@@ -17,3 +17,4 @@ Cada entrada indica fecha, qué aportó el autor y qué tareas técnicas realiz�
 | 2026-12-15 | Canción 2 | Petición expresa de que el asistente componga el motivo | **Composición por IA** de tres motivos candidatos, MIDI y escuchas previas | `02_cancion/motivos/` |
 | 2026-12-15 | Canción 2 | Petición: motivos «más liminales» | **Composición por IA** de una segunda tanda (D, E, F) | `02_cancion/motivos/` |
 | 2026-12-15 | Canción 2 | Elección del motivo D sin cambios | Tres bocetos de arreglo (asistente); motor ampliado: viento, burbujas, golpe de raíl, rumor de tren, filtro variable; `motor/arreglo.py` | `02_cancion/arreglos/`, `motor/` |
+| 2026-12-15 | Canción 2 | Elección del arreglo 3 «Ventanilla en cinco» | Registro; propuesta de estructura completa | `02_cancion/documentacion/DECISIONES.md` |
