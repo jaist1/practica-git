@@ -44,4 +44,7 @@ Armonía, estructura e instrumentación de los tres bocetos: propuestas del asis
    (bombo, palmas de ruido, charles), melodía de pulso tipo juguete, pad con chorus, fiesta de voces,
    desgaste de cinta + reducción de bits, final con la cinta parándose.
 
-Elección del autor: pendiente.
+**Elección del autor (2026-12-15): arreglo 3 · «Cinta del cumpleaños».**
+
+## Paso 5 · Estructura completa — propuesta del asistente, pendiente de aprobación/modificación del autor
+
