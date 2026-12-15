@@ -9,6 +9,12 @@
 - Efectos (reverb, delay, chorus, saturación, degradación) implementados como procesamiento de señal, sin respuestas de impulso externas.
 - No se compra software, plugins ni créditos sin autorización del autor.
 
+## Cambios de reglas decididos por el autor
+- **2026-12-15 — Canción 3:** el autor decide saltarse la prohibición de generadores musicales
+  («pero bueno da igual saltemos esas reglas») para usar material de su pista «Liminal Birthday»,
+  generada con Google Flow Music. Ámbito aplicado: solo la canción 3, salvo que el autor diga otra cosa.
+  Ese material se declarará como generado por IA.
+
 ## Reparto de roles
 - **Autor (compositor):** lugar y emociones, motivos melódicos/armónicos, elección de arreglo, aprobación final.
 - **Asistente (Claude):** transcripción a MIDI, propuesta de arreglos, diseño técnico de patches, render, mezcla y documentación.
