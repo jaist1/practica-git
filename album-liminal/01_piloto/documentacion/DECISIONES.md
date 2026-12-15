@@ -25,4 +25,23 @@ Las escuchas previas usan un timbre neutro (seno + triángulo, pedal de tónica,
 Se evitaron deliberadamente melodías conocidas (p. ej. «Cumpleaños feliz», canciones infantiles tradicionales);
 no se puede garantizar al 100 % la ausencia de coincidencias casuales con obras existentes.
 
+**Elección del autor (2026-12-15): motivo B · «Eco que se va», sin modificaciones.**
+
+## Paso 3 · MIDI
+`01_piloto/motivos/B_eco_que_se_va.mid` (Re dórico, 4/4, 66 BPM).
+
+## Paso 4 · Tres arreglos propuestos (asistente) — bocetos de ~45 s
+Código: `01_piloto/arreglos/bocetos.py`. Audio: `01_piloto/arreglos/boceto_*.wav`.
+Armonía, estructura e instrumentación de los tres bocetos: propuestas del asistente.
+
+1. **Fiesta tras la pared** — 66 BPM. Acordes Rem9 · Sol(add9) · Si♭maj7 · Do6.
+   Pad degradado, motivo en campana FM + piano sintetizado, grave sutil, bombo muy filtrado
+   (música oída a través de un tabique), voces sintetizadas lejanas, segunda vuelta con ecos irregulares.
+2. **Piscina vacía** — 54 BPM. Zumbido de fluorescentes sintetizado, dron grave, piano solo con el
+   motivo INCOMPLETO (sin la nota final), silencio total intencionado (~2 s), pad tardío
+   (Si♭maj7/Re → Re sus2), campana con solo las 3 primeras notas, una risa lejanísima. Reverb de ~8 s.
+3. **Cinta del cumpleaños** — 72 BPM. Acordes Rem7 · Sol7 · Si♭maj7 · Lam7. Percusión sintetizada
+   (bombo, palmas de ruido, charles), melodía de pulso tipo juguete, pad con chorus, fiesta de voces,
+   desgaste de cinta + reducción de bits, final con la cinta parándose.
+
 Elección del autor: pendiente.
