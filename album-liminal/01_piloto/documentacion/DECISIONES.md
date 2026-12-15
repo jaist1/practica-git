@@ -7,4 +7,7 @@
 
 Texto original del autor: «Una piscina de bolas de un parque infantil quiero nostalgia. Recuerdo voces de niños divirtiéndose un eco, ruido de cumpleaños»
 
+## Decisión de diseño sonoro (2026-12-15) — elección del autor
+- Voces de niños y ruido de cumpleaños: **opción A — sintetizadas** (ruido + filtros de formantes vocálicos, ininteligibles, lejanas y con eco). Sin grabaciones externas.
+
 ## Paso 2 · Motivo original — pendiente
