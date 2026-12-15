@@ -28,6 +28,24 @@ MOTIVOS = {
                (73, 4), (None, 2)]),
 }
 
+# Segunda tanda (2026-12-15), tras pedir el autor «algunas más liminales»:
+# más lentas, con más silencio, sin resolver y con ambigüedad tonal.
+MOTIVOS_2 = {
+    # Sin tercera (solo cuartas y quintas): no se sabe si es mayor o menor. 60 BPM, mucho silencio.
+    "D_anden_vacio": dict(
+        tempo=60, compas=(4, 4), tonica=40,
+        notas=[(71, 2), (76, 1), (69, 3), (None, 2), (71, .5), (66, 4.5), (None, 2)]),
+    # La frase se repite y a la segunda una nota se oscurece (Sol mayor -> Sol menor): una nube tapa el sol.
+    "E_nube_que_tapa_el_sol": dict(
+        tempo=66, compas=(4, 4), tonica=43,
+        notas=[(67, 1), (74, 1), (76, 2), (74, 1), (71, 3), (None, 1),
+               (67, 1), (74, 1), (75, 2), (74, 1), (70, 4), (None, 2)]),
+    # Escala de tonos enteros: sin centro tonal, flota. Un silencio largo parte la frase en dos.
+    "F_senal_lejana": dict(
+        tempo=70, compas=(4, 4), tonica=48,
+        notas=[(78, 1.5), (76, .5), (80, 3), (None, 3), (74, .5), (76, .5), (72, 4), (None, 2)]),
+}
+
 
 def escribir_midi(nombre, m):
     mid = mido.MidiFile(ticks_per_beat=480)
@@ -69,7 +87,8 @@ def escucha_previa(m):
 
 
 if __name__ == "__main__":
-    for nombre, m in MOTIVOS.items():
+    lote = MOTIVOS_2 if "--tanda2" in sys.argv else MOTIVOS
+    for nombre, m in lote.items():
         escribir_midi(nombre, m)
         guardar_wav24(os.path.join(AQUI, nombre + "_escucha.wav"), escucha_previa(m))
         print("ok", nombre)
