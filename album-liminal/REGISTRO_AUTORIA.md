@@ -13,3 +13,4 @@ Cada entrada indica fecha, qué aportó el autor y qué tareas técnicas realiz�
 | 2026-12-15 | Piloto | Aprobación de la estructura sin cambios; orden de construir | Construcción y mezcla v1.0: proyecto, MIDI, patches, stems FLAC 24 bits, mezcla WAV 24 bits, procedencia, declaración de autoría, sumas SHA-256 | `01_piloto/` |
 | 2026-12-15 | Canción 2 | Estética: Frutiger Aero | Registro; creación de carpetas | `02_cancion/` |
 | 2026-12-15 | Canción 2 | Lugar: colina verde infinita de fondo de pantalla, sin nadie (opción C) | Registro | `02_cancion/documentacion/DECISIONES.md` |
+| 2026-12-15 | Canción 2 | Imagen/emoción: tren liminal por las nubes, extraño y relajante | Registro | `02_cancion/documentacion/DECISIONES.md` |
