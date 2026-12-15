@@ -1,0 +1,11 @@
+{
+  "patch": "fantasma",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "campana_fm",
+  "ratio": 4.0,
+  "indice": 2.0,
+  "t60": 2.8,
+  "transporte": 18,
+  "retraso_negras": 1
+}

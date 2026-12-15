@@ -30,5 +30,13 @@ Código: `02_cancion/arreglos/bocetos.py`. Estética limpia (sin degradación de
 
 **Elección del autor (2026-12-15): arreglo 3 · «Ventanilla en cinco».**
 
-## Paso 5 · Estructura completa — propuesta del asistente, pendiente de aprobación/modificación del autor
+## Paso 5 · Estructura completa (propuesta del asistente)
+Intro 4 · A1 8 · B 8 (con «nube» en los compases 18–19) · Pausa 2 · A2 8 · Final 4 compases, 66 BPM, ~2:04 + cola.
+B: Lamaj9 · Sol#m7 · Fa#m9 · Sisus4, motivo aumentado en la voz. Final en Famaj7, el tren se aleja.
+**Aprobada por el autor sin cambios (2026-12-15): «apruebo la estructura tal cual, constrúyela».**
+
+## Paso 6 · Construcción y mezcla — v1.0 (2026-12-15)
+Proyecto: `proyecto/cancion.py`. Mezcla: `mezcla/cancion2_ventanilla_en_cinco_v1.0.wav` (24 bits / 48 kHz, 2:10,8 con cola, −14,6 LUFS, pico −1 dBFS).
+Título «Ventanilla en cinco»: provisional, tomado del nombre del arreglo; pendiente de que el autor lo confirme o cambie.
+Pendiente: escucha y aprobación del autor, o revisiones (v1.1…).
 - Nota: se evitará imitar sonidos de sistemas operativos, jingles o tonos de marcas concretas (obras identificables).

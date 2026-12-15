@@ -1,0 +1,8 @@
+{
+  "patch": "bajo",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "subgrave",
+  "osciladores": "seno + 2º armónico",
+  "ataque": 0.4
+}

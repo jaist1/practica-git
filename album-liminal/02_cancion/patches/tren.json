@@ -1,0 +1,15 @@
+{
+  "patch": "tren",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "golpe_rail",
+  "metodo": "impulso de ruido -> 3 resonadores metálicos (1150, 2870, 4630 Hz) + golpe grave con barrido + ruido corto; pasa-bajos 3,5 kHz",
+  "patron_negras": [
+    0,
+    0.25,
+    2.5,
+    2.75
+  ],
+  "ciclo_negras": 5,
+  "humanizacion_s": 0.006
+}

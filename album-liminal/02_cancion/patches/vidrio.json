@@ -1,0 +1,12 @@
+{
+  "patch": "vidrio",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "campana_fm",
+  "osciladores": "seno (FM 2 pares)",
+  "ratio": 4.0,
+  "indice": 2.0,
+  "t60": 2.8,
+  "par2_ratio": 1.41,
+  "duracion_minima_s": 3.0
+}

@@ -1,0 +1,9 @@
+{
+  "patch": "burbujas",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "burbujas",
+  "metodo": "senos con barrido ascendente y caída rápida, tiempos aleatorios",
+  "densidad": 1.4,
+  "semilla": 25
+}

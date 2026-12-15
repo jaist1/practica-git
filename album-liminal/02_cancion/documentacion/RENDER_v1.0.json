@@ -1,0 +1,59 @@
+{
+  "titulo": "Ventanilla en cinco",
+  "version": "v1.0",
+  "fecha_render": "2026-12-15",
+  "duracion_s": 130.84,
+  "frecuencia_muestreo": 48000,
+  "bits": 24,
+  "tempo": 66,
+  "secciones": [
+    [
+      "intro",
+      0,
+      4
+    ],
+    [
+      "A1",
+      4,
+      8
+    ],
+    [
+      "B",
+      12,
+      8
+    ],
+    [
+      "pausa",
+      20,
+      2
+    ],
+    [
+      "A2",
+      22,
+      8
+    ],
+    [
+      "final",
+      30,
+      4
+    ]
+  ],
+  "niveles_rms_objetivo_db": {
+    "pad": -25,
+    "bajo": -29,
+    "vidrio": -25,
+    "voz": -28,
+    "fantasma": -40,
+    "tren": -30,
+    "rumor": -36,
+    "burbujas": -38,
+    "viento": -35
+  },
+  "master": {
+    "saturacion": 1.1,
+    "pico_dbfs": -1.0,
+    "fundido_salida_s": 4.0
+  },
+  "ganancia_stems": 0.9120909775521494,
+  "nota": "mezcla = saturación suave(suma de stems × ganancia). La saturación es no lineal, así que la suma de stems no es idéntica bit a bit a la mezcla."
+}

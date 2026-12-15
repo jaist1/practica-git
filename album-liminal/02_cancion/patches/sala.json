@@ -1,0 +1,10 @@
+{
+  "patch": "sala",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "ir_sintetica",
+  "t60": 5.5,
+  "oscuridad": 0.35,
+  "semilla": 24,
+  "metodo": "respuesta de impulso generada con ruido que decae (no grabada)"
+}

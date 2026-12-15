@@ -1,0 +1,10 @@
+{
+  "patch": "voz",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "lead_pulso",
+  "osciladores": "pulso",
+  "ancho": 0.5,
+  "vibrato": 0.004,
+  "brillo": 1300
+}

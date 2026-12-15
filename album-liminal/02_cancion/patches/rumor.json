@@ -1,0 +1,7 @@
+{
+  "patch": "rumor",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "rumor_tren",
+  "metodo": "ruido pasa-bajos 180 Hz con ondulación + zumbido 61/122 Hz"
+}

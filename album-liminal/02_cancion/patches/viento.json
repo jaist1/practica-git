@@ -1,0 +1,8 @@
+{
+  "patch": "viento",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "viento",
+  "metodo": "ruido en 7 bandas con ganancias onduladas y desfasadas",
+  "semilla": 26
+}
