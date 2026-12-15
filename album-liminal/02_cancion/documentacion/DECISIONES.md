@@ -6,5 +6,13 @@
 - **Emoción / imagen (autor):** «lo que transmitiría un tren liminal yendo por las nubes, por el cielo, como algo extraño y relajante».
   Interpretación técnica del asistente: maravilla + calma con un punto irreal; tren sobre la colina infinita, entre nubes.
 
-## Paso 2 · Motivo — pendiente
+## Paso 2 · Motivo — COMPUESTO POR EL ASISTENTE (2026-12-15)
+El autor pidió expresamente: «compón tú». **El motivo de esta canción es composición de la IA.**
+
+Candidatos (`02_cancion/motivos/`):
+- **A · Andén de nubes** — Mi mayor, 4/4, 88 BPM: Si4 Mi5 Fa#5 Si5 (larga) La5 Sol#5 Fa#5 Re#5 (larga). Termina en la séptima mayor.
+- **B · Vía en cinco** — La lidio, 5/4, 92 BPM: La4 Do#5 Mi5 Re#5 Mi5 Si4 (larga) | Sol#4 Fa#4 Mi4 (larga). Termina en la quinta.
+- **C · Vaivén** — Fa# mayor pentatónico, 84 BPM, ritmo de tresillo largo-corto: Do#5 Re#5 Fa#5 | Re#5 Do#5 La#4 | Sol#4 La#4 Do#5 (larga). Termina en la quinta.
+
+Elección del autor: pendiente.
 - Nota: se evitará imitar sonidos de sistemas operativos, jingles o tonos de marcas concretas (obras identificables).

@@ -14,3 +14,4 @@ Cada entrada indica fecha, qué aportó el autor y qué tareas técnicas realiz�
 | 2026-12-15 | Canción 2 | Estética: Frutiger Aero | Registro; creación de carpetas | `02_cancion/` |
 | 2026-12-15 | Canción 2 | Lugar: colina verde infinita de fondo de pantalla, sin nadie (opción C) | Registro | `02_cancion/documentacion/DECISIONES.md` |
 | 2026-12-15 | Canción 2 | Imagen/emoción: tren liminal por las nubes, extraño y relajante | Registro | `02_cancion/documentacion/DECISIONES.md` |
+| 2026-12-15 | Canción 2 | Petición expresa de que el asistente componga el motivo | **Composición por IA** de tres motivos candidatos, MIDI y escuchas previas | `02_cancion/motivos/` |
