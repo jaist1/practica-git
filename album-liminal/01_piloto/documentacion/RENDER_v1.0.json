@@ -1,0 +1,61 @@
+{
+  "titulo": "Cinta del cumpleaños",
+  "version": "v1.0",
+  "fecha_render": "2026-12-15",
+  "duracion_s": 121.6,
+  "frecuencia_muestreo": 48000,
+  "bits": 24,
+  "tempo": 72,
+  "secciones": [
+    [
+      "intro",
+      0,
+      4
+    ],
+    [
+      "A1",
+      4,
+      8
+    ],
+    [
+      "B",
+      12,
+      8
+    ],
+    [
+      "corte",
+      20,
+      4
+    ],
+    [
+      "A2",
+      24,
+      8
+    ],
+    [
+      "final",
+      32,
+      4
+    ]
+  ],
+  "niveles_rms_objetivo_db": {
+    "pad": -26,
+    "bajo": -27,
+    "lead": -22,
+    "campana": -30,
+    "bateria": -27,
+    "fiesta": -31,
+    "cinta": -46
+  },
+  "master": {
+    "degradar_bits": 11,
+    "degradar_sr": 20000,
+    "pasa_bajos": 8000,
+    "saturacion": 1.6,
+    "wow": 0.0025,
+    "flutter": 0.0006,
+    "pico_dbfs": -1.0
+  },
+  "ganancia_normalizacion": 0.7920794237491827,
+  "nota": "mezcla = máster(suma de stems). El máster (reducción de bits + saturación) es no lineal, por lo que la suma de stems no es idéntica bit a bit a la mezcla."
+}

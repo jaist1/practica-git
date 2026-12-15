@@ -1,0 +1,12 @@
+{
+  "patch": "fiesta",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "balbuceo",
+  "metodo": "fuente glotal (sierra) + 3 resonadores de formantes",
+  "n_voces": 12,
+  "densidad": 1.0,
+  "risas": 0.25,
+  "semilla": 21,
+  "pasa_bajos": 2500
+}

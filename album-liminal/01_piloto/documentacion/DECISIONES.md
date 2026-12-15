@@ -46,5 +46,12 @@ Armonía, estructura e instrumentación de los tres bocetos: propuestas del asis
 
 **Elección del autor (2026-12-15): arreglo 3 · «Cinta del cumpleaños».**
 
-## Paso 5 · Estructura completa — propuesta del asistente, pendiente de aprobación/modificación del autor
+## Paso 5 · Estructura completa (propuesta del asistente)
+Intro 4 · A1 8 · B 8 · Corte 4 · A2 8 · Final 4 compases, 72 BPM, ~2:00.
+B con acordes Si♭maj7 · Do · Lam7 · Sol7; corte con caída de cinta y silencio total; última aparición del motivo incompleta.
+**Aprobada por el autor sin cambios (2026-12-15): «apruebo la estructura tal cual, constrúyela».**
+
+## Paso 6 · Construcción y mezcla — v1.0 (2026-12-15)
+Proyecto: `proyecto/cancion.py`. Mezcla: `mezcla/piloto_cinta_del_cumpleanos_v1.0.wav` (24 bits / 48 kHz, 2:01,6, −13,9 LUFS integrados, pico −1 dBFS).
+Pendiente: escucha y aprobación del autor, o revisiones (v1.1…).
 

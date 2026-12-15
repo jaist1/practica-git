@@ -441,3 +441,36 @@ def delay_retro(x, tiempo_s, feedback, mezcla, sr=SR):
     for k in range(1, 8):
         out[k * d:k * d + len(x)] += x * (feedback ** k)
     return (1 - mezcla) * np.pad(x, (0, len(out) - len(x))) + mezcla * out
+
+
+def velocidad_variable(x, vel):
+    """Lectura de cinta a velocidad variable. `vel` es la velocidad (1 = normal)
+    para cada muestra de SALIDA; cambia tono y tiempo a la vez, como una cinta real."""
+    x = a_estereo(x)
+    pos = np.cumsum(vel) - vel[0]
+    pos = np.clip(pos, 0, len(x) - 1)
+    idx = np.arange(len(x))
+    return np.stack([np.interp(pos, idx, x[:, c]) for c in range(2)], axis=1)
+
+
+def siseo_cinta(dur, semilla=0):
+    """Siseo de cinta: ruido blanco teñido (más energía en medios-agudos) con
+    leve modulación de nivel."""
+    n = n_muestras(dur)
+    r = rng(semilla)
+    x = np.stack([pasa_banda(ruido(n, semilla + c), 1500, 9000) for c in range(2)], axis=1)
+    mod = 1 + 0.15 * pasa_bajos(r.normal(0, 1, n), 2) * 10
+    return x * mod[:, None]
+
+
+def clic_play(semilla=0):
+    """Mecánica de 'play': dos chasquidos de ruido + golpe grave amortiguado."""
+    n = n_muestras(0.5)
+    x = np.zeros(n)
+    for k, (off, g) in enumerate(((0.0, 1.0), (0.085, 0.6))):
+        m = n_muestras(0.006)
+        i = n_muestras(off)
+        x[i:i + m] += g * pasa_banda(ruido(m, semilla + k), 1500, 7000) * np.linspace(1, 0, m)
+    golpe = bombo(0.5, f0=90, f1=55, dur=0.15)
+    x[: len(golpe)] += 0.5 * golpe
+    return x

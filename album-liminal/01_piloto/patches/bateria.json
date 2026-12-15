@@ -1,0 +1,19 @@
+{
+  "patch": "bateria",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "bombo": {
+    "f0": 110,
+    "f1": 42,
+    "dur": 0.6,
+    "metodo": "seno con barrido de tono + clic de ruido"
+  },
+  "palmada": {
+    "metodo": "3 ráfagas de ruido + cola, pasa-banda 800–3500 Hz"
+  },
+  "charles": {
+    "dur": 0.08,
+    "dur_abierto": 0.3,
+    "metodo": "ruido pasa-altos 7 kHz"
+  }
+}

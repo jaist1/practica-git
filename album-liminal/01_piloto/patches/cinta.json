@@ -1,0 +1,7 @@
+{
+  "patch": "cinta",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "clic_play + siseo_cinta",
+  "metodo": "ráfagas de ruido + golpe sintetizado; ruido pasa-banda"
+}

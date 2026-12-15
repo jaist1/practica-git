@@ -1,0 +1,18 @@
+{
+  "patch": "lead",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "lead_pulso",
+  "osciladores": "pulso",
+  "ancho": 0.35,
+  "vibrato": 0.006,
+  "vibrato_hz": 5.2,
+  "filtro": "pasa-bajos Butterworth 2º orden",
+  "brillo": 2200,
+  "env_adsr": [
+    0.015,
+    0.2,
+    0.6,
+    0.4
+  ]
+}

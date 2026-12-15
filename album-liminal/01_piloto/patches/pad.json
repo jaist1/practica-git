@@ -1,0 +1,16 @@
+{
+  "patch": "pad",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "pad_degradado + chorus",
+  "osciladores": "3 sierras desafinadas + pulso subarmónico",
+  "brillo": 2400,
+  "detune_cents": 9,
+  "wow": 0.004,
+  "ataque": 1.2,
+  "release": 2.0,
+  "chorus": {
+    "prof": 0.003,
+    "vel": 0.4
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "patch": "bajo",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "lead_pulso",
+  "osciladores": "pulso",
+  "ancho": 0.5,
+  "vibrato": 0,
+  "brillo": 500,
+  "duracion_negras": 1.2,
+  "ritmo_negras": [
+    0,
+    2.5
+  ]
+}

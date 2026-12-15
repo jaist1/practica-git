@@ -1,0 +1,12 @@
+{
+  "patch": "campana",
+  "parte_de": "init (oscilador sin procesar)",
+  "sin_samples": true,
+  "motor": "campana_fm",
+  "osciladores": "seno (FM 2 pares)",
+  "ratio": 3.5,
+  "indice": 3.5,
+  "t60": 3.5,
+  "par2_ratio": 1.41,
+  "duracion_minima_s": 3.5
+}
