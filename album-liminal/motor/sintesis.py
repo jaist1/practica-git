@@ -474,3 +474,92 @@ def clic_play(semilla=0):
     golpe = bombo(0.5, f0=90, f1=55, dur=0.15)
     x[: len(golpe)] += 0.5 * golpe
     return x
+
+
+# ============================================ AÑADIDOS PARA LA CANCIÓN 2
+def pasa_bajos_variable(x, fc_curva, bloque=512):
+    """Pasa-bajos cuya frecuencia de corte sigue una curva (una por muestra).
+    Se procesa por bloques conservando el estado del filtro."""
+    x = a_estereo(x)
+    y = np.zeros_like(x)
+    zi = None
+    for i in range(0, len(x), bloque):
+        fc = float(np.clip(fc_curva[min(i, len(fc_curva) - 1)], 40, SR * 0.45))
+        sos = signal.butter(2, fc, "low", fs=SR, output="sos")
+        if zi is None:
+            zi = np.zeros((sos.shape[0], 2, 2))
+        seg_ = x[i:i + bloque]
+        y[i:i + bloque], zi = signal.sosfilt(sos, seg_, axis=0, zi=zi)
+    return y
+
+
+def viento(dur, semilla=0, bandas=(250, 400, 650, 1000, 1600, 2500, 4000), vel=0.07):
+    """Viento: ruido dividido en bandas cuya ganancia ondula lentamente y
+    desfasada entre bandas -> ráfagas que 'barren' el espectro. Estéreo."""
+    n = n_muestras(dur)
+    t = tiempo(n)
+    r = rng(semilla)
+    out = np.zeros((n, 2))
+    for k, fc in enumerate(bandas):
+        w = np.stack([ruido(n, semilla + 10 * k + c) for c in range(2)], axis=1)
+        b = pasa_banda(w, fc / 1.3, fc * 1.3)
+        lfo = 0.5 + 0.5 * np.sin(2 * np.pi * vel * (1 + 0.3 * k) * t + r.random() * 6.28)
+        lfo = lfo ** 2 * (0.7 + 0.3 * pasa_bajos(r.normal(0, 1, n), 0.3) * 20)
+        out += b * np.clip(lfo, 0, None)[:, None] / (1 + k * 0.4)
+    return out
+
+
+def burbuja(semilla=0, f0=None, dur=None):
+    """Burbuja: seno con barrido de tono ascendente y caída rápida."""
+    r = rng(semilla)
+    f0 = f0 or r.uniform(600, 1800)
+    dur = dur or r.uniform(0.03, 0.09)
+    n = n_muestras(dur)
+    t = tiempo(n)
+    f = f0 * (1 + 1.8 * t / dur)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / (dur * 0.35)) * np.minimum(1, t / 0.002)
+
+
+def burbujas(dur, densidad=1.5, semilla=0):
+    r = rng(semilla)
+    out = np.zeros((n_muestras(dur), 2))
+    tt = r.exponential(1 / densidad)
+    k = 0
+    while tt < dur - 0.2:
+        b = burbuja(semilla * 1000 + k)
+        colocar(out, panear(b * r.uniform(0.3, 1), r.uniform(-0.8, 0.8)), tt)
+        # a veces sale un pequeño racimo
+        if r.random() < 0.3:
+            for j in range(r.integers(2, 5)):
+                colocar(out, panear(burbuja(semilla * 1000 + k * 10 + j) * 0.5, r.uniform(-0.8, 0.8)),
+                        tt + 0.04 * (j + 1))
+        tt += r.exponential(1 / densidad)
+        k += 1
+    return out
+
+
+def golpe_rail(vel=1.0, semilla=0):
+    """Golpe de rueda en junta de raíl: impulso que excita 3 resonadores
+    metálicos + golpe grave + ruido corto."""
+    n = n_muestras(0.35)
+    imp = np.zeros(n)
+    imp[:n_muestras(0.002)] = ruido(n_muestras(0.002), semilla)
+    metal = sum(g * resonador(imp, f, q) for f, q, g in ((1150, 18, 1.0), (2870, 25, 0.6), (4630, 30, 0.35)))
+    metal *= env_exp(n, 0.12)
+    grave = bombo(0.8, f0=85, f1=48, dur=0.2)
+    out = 0.6 * metal / (np.max(np.abs(metal)) + 1e-9)
+    out[:len(grave)] += 0.7 * grave
+    corto = pasa_bajos(ruido(n_muestras(0.02), semilla + 1), 2500) * np.linspace(1, 0, n_muestras(0.02))
+    out[:len(corto)] += 0.4 * corto
+    return out * vel
+
+
+def rumor_tren(dur, semilla=0):
+    """Rumor continuo del tren: ruido grave filtrado con ondulación lenta + zumbido de raíl."""
+    n = n_muestras(dur)
+    t = tiempo(n)
+    r = rng(semilla)
+    base = pasa_bajos(np.stack([ruido(n, semilla + c) for c in range(2)], axis=1), 180, 4)
+    ond = 1 + 0.3 * np.sin(2 * np.pi * 0.11 * t) + 0.2 * pasa_bajos(r.normal(0, 1, n), 1) * 10
+    zumb = 0.08 * (np.sin(2 * np.pi * 61 * t) + 0.4 * np.sin(2 * np.pi * 122 * t))
+    return base * ond[:, None] * 3 + zumb[:, None]
