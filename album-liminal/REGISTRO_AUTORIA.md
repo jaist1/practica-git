@@ -5,3 +5,4 @@ Cada entrada indica fecha, qué aportó el autor y qué tareas técnicas realiz�
 | Fecha | Canción | Aporte del autor | Tarea del asistente | Archivos |
 |---|---|---|---|---|
 | 2026-12-15 | — | Definición del concepto del álbum, reglas, arco emocional (seguridad familiar → esperanza extraña) y estética sonora | Creación de la estructura de carpetas y de este registro. Sin material musical generado. | `README.md`, `REGISTRO_AUTORIA.md` |
+| 2026-12-15 | Piloto | Lugar (piscina de bolas de parque infantil), emoción (nostalgia), recuerdos sensoriales (voces de niños, eco, ruido de cumpleaños) | Registro textual de la decisión | `01_piloto/documentacion/DECISIONES.md` |
